@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Time Series Analysis of Sales Data | Ewhoma Olori</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">EO</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#story">Story</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="project-page">
+
+        <!-- Project Hero -->
+        <section class="project-hero">
+
+            <p class="section-label">
+                06 — DATA ANALYTICS & PROGRAMMING
+            </p>
+
+            <h1>Time Series Analysis of Sales Data</h1>
+
+            <p class="project-subtitle">
+                Exploring historical retail sales patterns and applying
+                time series forecasting techniques to predict future
+                product demand and support business decision-making.
+            </p>
+
+            <div class="project-meta">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Matplotlib</span>
+                <span>Statsmodels</span>
+                <span>Scikit-learn</span>
+            </div>
+
+        </section>
+
+
+        <!-- Project Overview -->
+        <section class="project-section">
+
+            <p class="section-label">01 / PROJECT OVERVIEW</p>
+
+            <h2>Understanding the patterns behind retail sales.</h2>
+
+            <p>
+                Retail businesses generate large volumes of sales data
+                that can reveal valuable insights into customer demand,
+                seasonal purchasing behaviour and business performance.
+            </p>
+
+            <p>
+                This project, completed as part of the MBAI 5300G
+                Programming and Data Processing course at Ontario Tech
+                University, explored historical retail sales data using
+                Python and time series forecasting techniques.
+            </p>
+
+            <p>
+                The objective was to identify underlying sales trends,
+                understand recurring seasonal patterns and develop a
+                forecasting model capable of estimating future demand.
+            </p>
+
+        </section>
+
+
+        <!-- Project Preview -->
+        <section class="project-section">
+
+            <p class="section-label">02 / PROJECT PREVIEW</p>
+
+            <h2>Decomposing historical sales patterns.</h2>
+
+            <p>
+                Historical sales visualisations and forecasting analysis
+                provide insights into how retail demand changes over
+                time and how businesses can anticipate future sales.
+            </p>
+
+            <div class="project-cover">
+                <img
+                    src="../Images/Time-Series-Analysis.png"
+                    alt="Time series analysis and retail sales forecasting visualisation"
+                    style="width: 100%; height: auto; display: block;"
+                >
+            </div>
+
+        </section>
+
+
+        <!-- Business Problem -->
+        <section class="project-section">
+
+            <p class="section-label">03 / BUSINESS PROBLEM</p>
+
+            <h2>Anticipating demand in a changing retail environment.</h2>
+
+            <p>
+                Understanding sales patterns and anticipating future
+                demand can help retailers improve inventory management,
+                allocate resources and make more informed operational
+                decisions.
+            </p>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Historical sales performance</h3>
+                        <p>
+                            How have retail sales changed over time?
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>Seasonal sales patterns</h3>
+                        <p>
+                            Which days and months experience the
+                            highest and lowest sales activity?
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Future demand forecasting</h3>
+                        <p>
+                            Which forecasting model provides the most
+                            accurate predictions, and what sales levels
+                            can businesses anticipate?
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Data and Evidence -->
+        <section class="project-section">
+
+            <p class="section-label">04 / DATA & EVIDENCE</p>
+
+            <h2>Building the analysis on historical retail transactions.</h2>
+
+            <p>
+                The project used historical daily sales data from the
+                Kaggle Store Item Demand Forecasting Challenge.
+            </p>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Five years of historical sales data</h3>
+                        <p>
+                            Daily sales observations covering January
+                            2013 to December 2017.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>10 retail stores</h3>
+                        <p>
+                            Sales observations across ten stores
+                            within the dataset.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>50 unique products</h3>
+                        <p>
+                            Product-level sales records supporting
+                            the analysis of retail demand patterns.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>913,000 daily sales observations</h3>
+                        <p>
+                            Historical records across store, item
+                            and date combinations.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Analytical Methodology -->
+        <section class="project-section">
+
+            <p class="section-label">05 / ANALYTICAL METHODOLOGY</p>
+
+            <h2>From historical observations to future predictions.</h2>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Data collection and preparation</h3>
+                        <p>
+                            Imported the historical sales dataset
+                            and prepared it for analysis using Python
+                            and Pandas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>Data processing and aggregation</h3>
+                        <p>
+                            Organised sales observations by date and
+                            aggregated records to examine daily,
+                            monthly and yearly sales patterns.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Exploratory data analysis</h3>
+                        <p>
+                            Examined historical sales performance,
+                            growth patterns and recurring variations
+                            in demand.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>Trend and seasonality analysis</h3>
+                        <p>
+                            Investigated long-term sales movements
+                            and recurring weekly and monthly patterns.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>05</span>
+                    <div>
+                        <h3>Time series modelling</h3>
+                        <p>
+                            Applied forecasting techniques to
+                            estimate future retail sales.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>06</span>
+                    <div>
+                        <h3>Model evaluation and selection</h3>
+                        <p>
+                            Compared forecasting performance to
+                            identify the most suitable model.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>07</span>
+                    <div>
+                        <h3>Forecast generation</h3>
+                        <p>
+                            Generated a 90-day sales forecast
+                            using the selected forecasting model.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Key Findings -->
+        <section class="project-section">
+
+            <p class="section-label">06 / KEY FINDINGS</p>
+
+            <h2>What the historical sales data revealed.</h2>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>7.94 million units — 2013</h3>
+                        <p>
+                            Total recorded retail sales during
+                            the first year of the analysis.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>10.73 million units — 2017</h3>
+                        <p>
+                            Total recorded retail sales during
+                            the final year, demonstrating growth
+                            over the historical period.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Approximately 35% sales growth</h3>
+                        <p>
+                            Overall increase in annual sales
+                            between 2013 and 2017.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>Strong seasonal patterns</h3>
+                        <p>
+                            Retail sales exhibited recurring
+                            variations across days of the week
+                            and months of the year.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Seasonality Analysis -->
+        <section class="project-section">
+
+            <p class="section-label">07 / SEASONALITY ANALYSIS</p>
+
+            <h2>When do customers buy the most?</h2>
+
+            <p>
+                Examining average sales across different days and
+                months revealed recurring demand patterns that could
+                support operational and inventory planning.
+            </p>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Sunday — highest average daily sales</h3>
+                        <p>
+                            Approximately 62 units per store-item
+                            observation, representing the strongest
+                            day of the week.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>Monday — lowest average daily sales</h3>
+                        <p>
+                            Approximately 41 units per store-item
+                            observation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>July — strongest sales month</h3>
+                        <p>
+                            Average daily sales of approximately
+                            67 units per store-item observation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>January — weakest sales month</h3>
+                        <p>
+                            Average daily sales of approximately
+                            35 units per store-item observation.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Forecasting Model -->
+        <section class="project-section">
+
+            <p class="section-label">08 / FORECASTING MODEL</p>
+
+            <h2>Identifying the most suitable forecasting approach.</h2>
+
+            <p>
+                The Holt-Winters Additive model was selected as the
+                best-performing forecasting approach among the models
+                evaluated in the project.
+            </p>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Holt-Winters Additive</h3>
+                        <p>
+                            An exponential smoothing approach that
+                            accounts for the underlying level,
+                            trend and additive seasonal patterns
+                            within a time series.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>18.21% — Mean Absolute Percentage Error (MAPE)</h3>
+                        <p>
+                            The model's predictions differed from
+                            actual observations by an average
+                            absolute percentage of 18.21% over
+                            the evaluation period.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Forecasting uncertainty</h3>
+                        <p>
+                            Although the selected model performed
+                            best among the evaluated approaches,
+                            the error indicates that meaningful
+                            uncertainty remains in its predictions.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Forecast Results -->
+        <section class="project-section">
+
+            <p class="section-label">09 / FORECAST RESULTS</p>
+
+            <h2>Anticipating the next 90 days of retail demand.</h2>
+
+            <p>
+                Using the selected Holt-Winters Additive model,
+                a 90-day sales forecast was generated for January
+                through March 2018.
+            </p>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>90-day forecasting horizon</h3>
+                        <p>
+                            Forecasted daily sales for the first
+                            three months of 2018.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>17,700–27,000 units</h3>
+                        <p>
+                            Approximate range of forecasted total
+                            daily sales across the stores and
+                            products in the dataset.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Recurring demand fluctuations</h3>
+                        <p>
+                            Forecasted sales reflected recurring
+                            variations associated with historical
+                            seasonal demand patterns.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <p>
+                These figures represent model-generated forecasts
+                rather than confirmed sales transactions.
+            </p>
+
+        </section>
+
+
+        <!-- Business Insights -->
+        <section class="project-section">
+
+            <p class="section-label">10 / BUSINESS INSIGHTS</p>
+
+            <h2>Turning sales forecasts into practical decisions.</h2>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Inventory management</h3>
+                        <p>
+                            Anticipating periods of higher demand
+                            can help retailers maintain appropriate
+                            inventory levels and reduce the risk
+                            of stock shortages.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>Workforce planning</h3>
+                        <p>
+                            Identifying peak sales periods can
+                            support staffing and operational
+                            resource allocation.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Promotional planning</h3>
+                        <p>
+                            Understanding seasonal sales patterns
+                            can help businesses plan promotional
+                            activities during stronger and weaker
+                            demand periods.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>Demand forecasting</h3>
+                        <p>
+                            Historical sales patterns and predictive
+                            models can support purchasing decisions,
+                            budgeting and operational planning.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>05</span>
+                    <div>
+                        <h3>Data-driven decision-making</h3>
+                        <p>
+                            The project demonstrates how programming,
+                            statistical analysis and predictive
+                            analytics can translate historical data
+                            into practical business insights.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Limitations -->
+        <section class="project-section">
+
+            <p class="section-label">11 / LIMITATIONS</p>
+
+            <h2>Understanding the boundaries of the analysis.</h2>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Historical data dependency</h3>
+                        <p>
+                            Forecasts rely on historical sales
+                            patterns that may not remain consistent
+                            under changing market conditions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>Limited external variables</h3>
+                        <p>
+                            The analysis does not explicitly account
+                            for external factors such as promotions,
+                            pricing changes, economic conditions
+                            or supply chain disruptions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Aggregated sales patterns</h3>
+                        <p>
+                            Overall sales trends may conceal
+                            differences in demand across individual
+                            products and stores.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>Forecast uncertainty</h3>
+                        <p>
+                            The model's historical performance does
+                            not guarantee future accuracy. Actual
+                            sales may differ from predicted values.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tools and Technologies -->
+        <section class="project-section">
+
+            <p class="section-label">12 / TOOLS & TECHNOLOGIES</p>
+
+            <h2>The analytical toolkit.</h2>
+
+            <div class="project-meta">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Matplotlib</span>
+                <span>Statsmodels</span>
+                <span>Scikit-learn</span>
+                <span>Jupyter Notebook</span>
+            </div>
+
+        </section>
+
+
+        <!-- Data Sources -->
+        <section class="project-section">
+
+            <p class="section-label">13 / DATA SOURCES</p>
+
+            <h2>Research and data references.</h2>
+
+            <ul class="source-list">
+
+                <li>
+                    <a
+                        href="https://www.kaggle.com/competitions/demand-forecasting-kernels-only/data"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Kaggle — Store Item Demand Forecasting Challenge
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Explore the Project -->
+        <section class="project-section project-links">
+
+            <p class="section-label">EXPLORE THE PROJECT</p>
+
+            <h2 class="project-cta-title">
+                Explore the complete analysis.
+            </h2>
+
+            <p>
+                Access the project materials, Python analysis,
+                forecasting methodology, visualisations and
+                supporting documentation.
+            </p>
+
+            <div class="project-buttons">
+
+                <a
+                    href="https://drive.google.com/drive/folders/1x6VwdiPrgjVHQBoY9IZTpv_fW68Cw2I9?usp=drive_link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-primary"
+                >
+                    View Project Files
+                </a>
+
+                <a
+                    href="../index.html#projects"
+                    class="btn-secondary"
+                >
+                    Back to All Projects
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="project-footer">
+
+        <p>
+            © 2026 Ewhoma Okemena Olori. All rights reserved.
+        </p>
+
+        <a href="../index.html">Back to Portfolio</a>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,797 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christmas Grocery Basket Forecast | Ewhoma Olori</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">EO</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#story">Story</a></li>
+                <li><a href="../index.html#projects">Projects</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="project-page">
+
+        <!-- Hero Section -->
+        <section class="project-hero">
+
+            <p class="section-label">
+                05 — BUSINESS ANALYTICS
+            </p>
+
+            <h1>
+                Forecasting and Predicting the Cost of a Christmas Grocery Basket
+            </h1>
+
+            <p class="project-subtitle">
+                Exploring historical grocery price trends and applying
+                time series forecasting techniques to predict the cost
+                of a Canadian household's Christmas grocery basket.
+            </p>
+
+            <div class="project-meta">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Matplotlib</span>
+                <span>Statsmodels</span>
+                <span>Scikit-learn</span>
+            </div>
+
+        </section>
+
+
+        <!-- Project Overview -->
+        <section class="project-section">
+
+            <p class="section-label">01 / PROJECT OVERVIEW</p>
+
+            <h2>How much will Christmas cost?</h2>
+
+            <p>
+                Rising grocery prices have become an important concern
+                for Canadian households, particularly during festive
+                periods when household spending often increases.
+            </p>
+
+            <p>
+                This group project, completed as part of the MBAI 5100G
+                Business Analytics course at Ontario Tech University,
+                examined historical grocery prices and applied time
+                series forecasting models to estimate the cost of a
+                Christmas grocery basket in December 2026.
+            </p>
+
+            <p>
+                The analysis focused on a fixed basket of ten grocery
+                products selected to represent a Christmas meal for
+                a household of four.
+            </p>
+
+        </section>
+
+
+        <!-- Project Preview -->
+        <section class="project-section">
+
+            <p class="section-label">02 / PROJECT PREVIEW</p>
+
+            <h2>Understanding the changing cost of groceries.</h2>
+
+            <p>
+                Historical price analysis and forecasting visualisations
+                reveal how grocery costs have evolved over time and
+                provide insights into expected future household expenses.
+            </p>
+
+            <div class="project-cover">
+
+                <img
+                    src="../Images/Forecasting-a-Christmas-Grocery-Basket.png"
+                    alt="Christmas grocery basket price analysis and forecasting project"
+                    style="width: 100%; height: auto; display: block;"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- Business Problem -->
+        <section class="project-section">
+
+            <p class="section-label">03 / BUSINESS PROBLEM</p>
+
+            <h2>Planning for an increasingly expensive Christmas.</h2>
+
+            <p>
+                Understanding historical grocery price movements
+                can help households anticipate future expenses,
+                improve budgeting decisions and prepare for
+                seasonal spending.
+            </p>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Historical price changes</h3>
+                        <p>
+                            How has the cost of a Christmas grocery
+                            basket changed since 2017?
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>Product-level price movements</h3>
+                        <p>
+                            Which grocery products have experienced
+                            the largest price increases?
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Forecasting future costs</h3>
+                        <p>
+                            Which forecasting model provides the most
+                            accurate predictions, and what is the
+                            expected basket cost in December 2026?
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Data and Evidence -->
+        <section class="project-section">
+
+            <p class="section-label">04 / DATA &amp; EVIDENCE</p>
+
+            <h2>Building the analysis on historical grocery prices.</h2>
+
+            <p>
+                The project used monthly average retail price data
+                from Statistics Canada, covering grocery products
+                sold across Canada.
+            </p>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>106 grocery products</h3>
+                        <p>
+                            The original dataset contained monthly
+                            retail price information for 106 products.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>January 2017 – September 2026</h3>
+                        <p>
+                            The historical period provided nearly
+                            ten years of monthly grocery price data
+                            for trend and forecasting analysis.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>10 selected grocery products</h3>
+                        <p>
+                            A fixed basket was constructed to
+                            represent a Christmas meal for a
+                            household of four.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Analytical Methodology -->
+        <section class="project-section">
+
+            <p class="section-label">05 / ANALYTICAL METHODOLOGY</p>
+
+            <h2>From raw data to actionable predictions.</h2>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Data collection and preparation</h3>
+                        <p>
+                            Collected historical grocery price data,
+                            prepared the dataset and organised monthly
+                            observations for time series analysis.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>Basket construction</h3>
+                        <p>
+                            Selected ten grocery products and
+                            calculated the monthly cost of a
+                            fixed Christmas grocery basket.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Exploratory data analysis</h3>
+                        <p>
+                            Examined historical price movements,
+                            product-level changes, trends and
+                            potential seasonal patterns.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>Time series modelling</h3>
+                        <p>
+                            Developed and compared multiple
+                            exponential smoothing models to
+                            forecast future basket costs.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>05</span>
+                    <div>
+                        <h3>Model evaluation and selection</h3>
+                        <p>
+                            Evaluated forecasting accuracy using
+                            Mean Squared Error, Mean Absolute Error
+                            and Mean Absolute Percentage Error.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>06</span>
+                    <div>
+                        <h3>Forecast generation</h3>
+                        <p>
+                            Used the best-performing model to
+                            forecast grocery basket costs for
+                            October, November and December 2026.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Key Findings -->
+        <section class="project-section">
+
+            <p class="section-label">06 / KEY FINDINGS</p>
+
+            <h2>The changing price of Christmas.</h2>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>$62.45 — December 2017</h3>
+                        <p>
+                            The historical cost of the selected
+                            Christmas grocery basket in 2017.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>$91.83 — December 2025</h3>
+                        <p>
+                            The cost of the same fixed basket
+                            eight years later.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>47.05% increase</h3>
+                        <p>
+                            The overall increase in the cost of
+                            the Christmas grocery basket between
+                            December 2017 and December 2025.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>Uneven product-level price increases</h3>
+                        <p>
+                            Between January 2017 and September 2026,
+                            beef prices increased by 94.7%,
+                            onions by 76.5%, potatoes by 71.2%
+                            and broccoli by 11.4%.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Forecasting Models -->
+        <section class="project-section">
+
+            <p class="section-label">07 / FORECASTING MODELS</p>
+
+            <h2>Comparing approaches to predicting future prices.</h2>
+
+            <p>
+                Five exponential smoothing model configurations
+                were evaluated to identify the most suitable
+                approach for forecasting the grocery basket cost.
+            </p>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Simple Exponential Smoothing</h3>
+                        <p>
+                            A baseline forecasting approach that
+                            assigns greater weight to more recent
+                            observations.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>Holt's Method — Model 1</h3>
+                        <p>
+                            An exponential smoothing configuration
+                            that accounts for changes in the
+                            underlying trend.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Holt's Method — Model 2</h3>
+                        <p>
+                            An alternative Holt model configuration
+                            evaluated to compare forecasting
+                            performance.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>Holt-Winters Additive</h3>
+                        <p>
+                            Incorporates trend and seasonal
+                            components where seasonal variations
+                            are approximately constant.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>05</span>
+                    <div>
+                        <h3>Holt-Winters Multiplicative</h3>
+                        <p>
+                            Accounts for trend and seasonal
+                            variations that change proportionally
+                            with the level of the time series.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Model Performance -->
+        <section class="project-section">
+
+            <p class="section-label">08 / MODEL PERFORMANCE</p>
+
+            <h2>Identifying the best-performing forecasting model.</h2>
+
+            <p>
+                The Holt-Winters Multiplicative model achieved
+                the best forecasting performance among the
+                evaluated models and was selected for generating
+                the final grocery basket forecasts.
+            </p>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>6.83 — Mean Squared Error (MSE)</h3>
+                        <p>
+                            Measures the average squared difference
+                            between actual and predicted values,
+                            penalising larger forecasting errors.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>1.91 — Mean Absolute Error (MAE)</h3>
+                        <p>
+                            Indicates an average absolute
+                            forecasting error of approximately
+                            $1.91.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>2.03% — Mean Absolute Percentage Error (MAPE)</h3>
+                        <p>
+                            Indicates that the model's predictions
+                            differed from actual values by an
+                            average absolute percentage of 2.03%
+                            over the evaluation period.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Forecast Results -->
+        <section class="project-section">
+
+            <p class="section-label">09 / FORECAST RESULTS</p>
+
+            <h2>What could Christmas 2026 cost?</h2>
+
+            <p>
+                Using the selected Holt-Winters Multiplicative
+                model, the following grocery basket costs
+                were forecast for the final three months of 2026.
+            </p>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>$89.99 — October 2026</h3>
+                        <p>
+                            Forecasted monthly grocery basket cost.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>$91.90 — November 2026</h3>
+                        <p>
+                            Forecasted monthly grocery basket cost.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>$95.73 — December 2026</h3>
+                        <p>
+                            Predicted cost of the selected
+                            Christmas grocery basket for
+                            a household of four.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <p>
+                These figures represent model-generated forecasts
+                based on historical observations rather than
+                confirmed retail prices.
+            </p>
+
+        </section>
+
+
+        <!-- Business Insights -->
+        <section class="project-section">
+
+            <p class="section-label">10 / BUSINESS INSIGHTS</p>
+
+            <h2>Turning forecasts into practical decisions.</h2>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Household financial planning</h3>
+                        <p>
+                            Historical price trends and forecasts
+                            can help households anticipate expenses
+                            and develop more informed festive
+                            spending budgets.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>Product substitution</h3>
+                        <p>
+                            Identifying products with substantial
+                            price increases can help consumers
+                            consider more affordable alternatives.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>Retail planning</h3>
+                        <p>
+                            Understanding historical price trends
+                            and seasonality can support pricing
+                            analysis and promotional planning.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>Data-driven decision-making</h3>
+                        <p>
+                            The project demonstrates how predictive
+                            analytics can translate historical
+                            observations into practical insights
+                            for consumers and businesses.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Limitations -->
+        <section class="project-section">
+
+            <p class="section-label">11 / LIMITATIONS</p>
+
+            <h2>Understanding the boundaries of the analysis.</h2>
+
+            <div class="method-list">
+
+                <div class="method-item">
+                    <span>01</span>
+                    <div>
+                        <h3>Fixed basket composition</h3>
+                        <p>
+                            The selected basket represents a
+                            specific Christmas meal and may not
+                            reflect the purchasing habits of
+                            every Canadian household.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>02</span>
+                    <div>
+                        <h3>National average prices</h3>
+                        <p>
+                            Average retail prices may not capture
+                            differences between provinces,
+                            retailers or individual promotions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>03</span>
+                    <div>
+                        <h3>External economic factors</h3>
+                        <p>
+                            Unexpected changes in supply chains,
+                            inflation, weather conditions and
+                            economic policies may influence
+                            future grocery prices.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="method-item">
+                    <span>04</span>
+                    <div>
+                        <h3>Forecast uncertainty</h3>
+                        <p>
+                            Historical forecasting performance
+                            does not guarantee future accuracy.
+                            Actual prices may differ from the
+                            predicted values.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tools and Technologies -->
+        <section class="project-section">
+
+            <p class="section-label">12 / TOOLS &amp; TECHNOLOGIES</p>
+
+            <h2>The analytical toolkit.</h2>
+
+            <div class="project-meta">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Matplotlib</span>
+                <span>Seaborn</span>
+                <span>Statsmodels</span>
+                <span>Scikit-learn</span>
+                <span>Jupyter Notebook</span>
+            </div>
+
+        </section>
+
+
+        <!-- Data Sources -->
+        <section class="project-section">
+
+            <p class="section-label">13 / DATA SOURCES</p>
+
+            <h2>Research and data references.</h2>
+
+            <ul class="source-list">
+
+                <li>
+                    <a
+                        href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810024502"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Statistics Canada — Monthly Average Retail
+                        Prices for Selected Products
+                        (Table 18-10-0245-02)
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Explore the Project -->
+        <section class="project-section project-links">
+
+            <p class="section-label">EXPLORE THE PROJECT</p>
+
+            <h2 class="project-cta-title">
+                Explore the complete analysis.
+            </h2>
+
+            <p>
+                Access the project materials, forecasting
+                methodology, Python analysis, visualisations
+                and supporting documentation.
+            </p>
+
+            <div class="project-buttons">
+
+                <a
+                    href="https://drive.google.com/drive/folders/1Nd9F0uLauPLjM0t7fd8zmCkT0KXR3aWK?usp=drive_link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-primary"
+                >
+                    View Project Files
+                </a>
+
+                <a
+                    href="../index.html#projects"
+                    class="btn-secondary"
+                >
+                    Back to All Projects
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="project-footer">
+
+        <p>
+            © 2026 Ewhoma Okemena Olori. All rights reserved.
+        </p>
+
+        <a href="../index.html">
+            Back to Portfolio
+        </a>
+
+    </footer>
+
+</body>
+</html>
